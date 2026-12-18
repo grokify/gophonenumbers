@@ -23,8 +23,8 @@ github.com/grokify/goauth v0.25.1 h1:B/+jGcChTLVQDdGMYsWrPZNLtJWFgMAeX23sr/sXTxc
 github.com/grokify/goauth v0.25.1/go.mod h1:Mygo2AlN/pk86NFE13IqUs1v+ObpFSA1yh2kjfHsFGo=
 github.com/grokify/gocharts/v2 v2.27.2 h1:pXTmXejJHczExsYQfcwPbO474IlBahnH+wosJCERgdU=
 github.com/grokify/gocharts/v2 v2.27.2/go.mod h1:8mGeSi5yIDECAjYu42hT8OIxWxg//XS49ix63/FTeLY=
-github.com/grokify/mogo v0.75.0 h1:YVOGu49NWvltMfG9wh3aarRD6CTF7y0llEFU+HU9drc=
-github.com/grokify/mogo v0.75.0/go.mod h1:FLksmFRywriEucyYLAGyub7C0po49Yc/nHc9q9gX67w=
+github.com/grokify/mogo v0.76.0 h1:/wV5WkGjkvzNMDZe41r/4bDMHoM3IFt1yIxn/Oyei9Q=
+github.com/grokify/mogo v0.76.0/go.mod h1:myaj6eD+lz7XC96IsrOooQo+eeXZHa7g8UBN3CY+Mtc=
 github.com/huandu/xstrings v1.6.3 h1:7997PcI0mYC9uPNBJ7udg/KrdJh1GhJid8f2tzKFHYQ=
 github.com/huandu/xstrings v1.6.3/go.mod h1:y5/lhBue+AyNmUVz9RLU9xbLR0o4KIIExikq4ovT0aE=
 github.com/jessevdk/go-flags v1.6.1 h1:Cvu5U8UGrLay1rZfv/zP7iLpSHGUZ/Ou68T0iX1bBK4=
